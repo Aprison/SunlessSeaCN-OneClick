@@ -1,10 +1,26 @@
-第三方组件与许可说明
+﻿第三方组件与许可说明
 ====================
 
-本一键安装包包含以下第三方组件。各组件按其原发布内容原样打包，本安装包未修改其程序文件。
+本一键安装包涉及以下上游项目与第三方组件。凡随包分发的组件均按其原发布内容原样打包，本安装包未修改其程序文件。
 
-一、《Sunless Sea》中文汉化插件 SunlessSeaChineseTranslation 6.0.0
------------------------------------------------------------------
+一、《Sunless Sea》游戏文本汉化项目 InstantComet/SunlessSea
+-----------------------------------------------------------
+
+作者/发布者：InstantComet
+项目地址：https://github.com/InstantComet/SunlessSea
+最新版本：24.12.10（2024 年 12 月）
+最新版本地址：https://github.com/InstantComet/SunlessSea/releases/tag/24.12.10
+
+说明：这是最初的《Sunless Sea》游戏文本汉化项目。项目 README 说明其延续自：
+https://github.com/diskrubbish/Sunless_Sea_Chinese_Translation_Mod_Re
+
+本安装包在说明中追溯并致谢该项目的游戏文本汉化工作。
+授权说明：该项目仓库根目录未提供 LICENSE 文件，README 中也未标注明确的开源许可证；
+相关权利归原作者及贡献者所有，本安装包仅作署名和来源说明，不对该项目内容重新授权。
+
+
+二、《Sunless Sea》界面汉化插件 SunlessSeaChineseTranslation 6.0.0（SunlessSeaCN）
+--------------------------------------------------------------------------------
 
 作者/发布者：tinygrox
 项目名称：SunlessSeaCN
@@ -23,13 +39,13 @@
 本安装包为谨慎起见，同时保留上述两种授权声明及对应的署名信息。
 如两份声明存在不一致之处，应以原作者 tinygrox 的说明为准。
 
-本安装包对原汉化项目的使用方式：
+本安装包对原界面汉化项目的使用方式：
 - 仅将原项目发布的 SunlessSeaChineseTranslation 6.0.0 压缩包原样放入 payload 目录；
 - 未修改原汉化插件程序、图片和翻译内容；
 - 仅新增自动安装脚本（Install.cmd、install.ps1）、使用说明和本许可说明文件。
 
 
-二、BepInEx 5.4.23.5（win x64）
+三、BepInEx 5.4.23.5（win x64）
 -------------------------------
 
 项目地址：https://github.com/BepInEx/BepInEx
@@ -46,7 +62,7 @@ BepInEx 发布包中还包含 HarmonyX、MonoMod、Mono.Cecil 等第三方组件
 - Mono.Cecil：https://github.com/jbevain/cecil
 
 
-三、其他说明
+四、其他说明
 ------------
 
 1. 本安装包不包含《Sunless Sea》游戏本体。

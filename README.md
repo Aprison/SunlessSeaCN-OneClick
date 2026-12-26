@@ -2,7 +2,7 @@
 
 《无光之海》（Sunless Sea）Steam 64 位版的一键汉化安装包。
 
-本仓库只提供自动安装脚本与打包脚本，用于把原汉化项目 [tinygrox/SunlessSeaCN](https://github.com/tinygrox/SunlessSeaCN) 发布的汉化插件和 BepInEx 5.4.23.5 部署到游戏目录。原汉化插件内容未作修改。
+本仓库只提供自动安装脚本与打包脚本，用于把界面汉化项目 [tinygrox/SunlessSeaCN](https://github.com/tinygrox/SunlessSeaCN) 发布的 `SunlessSeaChineseTranslation 6.0.0` 和 BepInEx 5.4.23.5 部署到游戏目录；游戏文本汉化内容追溯至最初的项目 [InstantComet/SunlessSea](https://github.com/InstantComet/SunlessSea)。原汉化内容未作修改。
 
 ## 下载与使用
 
@@ -41,7 +41,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build-package.ps1
 
 ## 许可与致谢
 
-- 原汉化项目：[tinygrox/SunlessSeaCN](https://github.com/tinygrox/SunlessSeaCN)，作者 tinygrox。仓库根目录的 `LICENSE` 为 GNU GPL v3.0，README 同时声明 CC-BY 4.0；本包按原样再分发，并附上许可证文本与署名说明，详见 [installer/licenses/THIRD-PARTY-NOTICES.txt](installer/licenses/THIRD-PARTY-NOTICES.txt)。
+- 游戏文本汉化：[InstantComet/SunlessSea](https://github.com/InstantComet/SunlessSea)，最初的《Sunless Sea》游戏文本汉化项目，项目 README 说明其延续自 [diskrubbish/Sunless_Sea_Chinese_Translation_Mod_Re](https://github.com/diskrubbish/Sunless_Sea_Chinese_Translation_Mod_Re)，最新版本为 24.12.10。该仓库未提供明确许可证文件，本仓库仅作署名与来源说明，相关权利归原作者及贡献者所有。
+- 界面汉化插件：[tinygrox/SunlessSeaCN](https://github.com/tinygrox/SunlessSeaCN)，作者 tinygrox。仓库根目录的 `LICENSE` 为 GNU GPL v3.0，README 同时声明 CC-BY 4.0；本包按原样再分发，并附上许可证文本与署名说明，详见 [installer/licenses/THIRD-PARTY-NOTICES.txt](installer/licenses/THIRD-PARTY-NOTICES.txt)。
 - BepInEx 5.4.23.5：MIT License（Copyright (c) 2018 Bepis），全文见 [installer/licenses/BepInEx-LICENSE.txt](installer/licenses/BepInEx-LICENSE.txt)。
 - 本仓库新增的安装脚本、打包脚本与文档：MIT License，见根目录 [LICENSE](LICENSE)。第三方组件仍适用其各自许可证，不在本仓库 MIT 授权范围内。
 - 本安装包不包含《Sunless Sea》游戏本体；游戏及相关素材的权利归其各自权利人所有。

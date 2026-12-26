@@ -4,11 +4,16 @@
 致谢
 ----
 
-本安装包所使用的《Sunless Sea》中文汉化补丁，由 tinygrox 制作并通过 GitHub 项目 SunlessSeaCN（https://github.com/tinygrox/SunlessSeaCN）公开发布。在此，谨向 tinygrox 以及所有参与和支持该项目的贡献者致以诚挚的感谢。
+本安装包所涉及的《Sunless Sea》中文汉化内容，来自以下两个上游汉化项目：
 
-本一键安装包仅在原汉化项目提供的汉化包基础上增加了自动安装脚本，以及配套的文件校验、备份与恢复功能；未对原汉化内容进行修改。汉化内容的相关权利归原作者及贡献者所有。
+- 游戏文本汉化：InstantComet/SunlessSea（https://github.com/InstantComet/SunlessSea），这是最初的《Sunless Sea》游戏文本汉化项目，项目 README 说明其延续自 diskrubbish/Sunless_Sea_Chinese_Translation_Mod_Re，最新发布版本为 2024 年 12 月的 24.12.10。
+- 界面汉化插件：tinygrox/SunlessSeaCN（https://github.com/tinygrox/SunlessSeaCN），本安装包内的 SunlessSeaChineseTranslation 6.0.0 即来自该项目。
 
-原汉化项目在仓库根目录附有 GNU GPL v3.0 的 LICENSE 文件，同时其 README 声明采用 CC-BY 4.0 协议。为便于查阅，本安装包在 licenses 文件夹中附上了原项目许可证文本及许可说明；两份声明如存在不一致之处，以原作者说明为准。
+在此，谨向 InstantComet、tinygrox 以及所有参与和支持这两个项目的贡献者致以诚挚的感谢。
+
+本一键安装包仅在上述原汉化项目提供的汉化包基础上增加了自动安装脚本，以及配套的文件校验、备份与恢复功能；未对原汉化内容进行修改。汉化内容的相关权利归原作者及贡献者所有。
+
+原界面汉化项目 tinygrox/SunlessSeaCN 在仓库根目录附有 GNU GPL v3.0 的 LICENSE 文件，同时其 README 声明采用 CC-BY 4.0 协议。为便于查阅，本安装包在 licenses 文件夹中附上了该项目许可证文本及许可说明；两份声明如存在不一致之处，以原作者说明为准。游戏文本汉化项目 InstantComet/SunlessSea 的仓库未标注具体开源许可证，本安装包仅作署名和来源说明。
 
 
 一、这个安装包是什么
@@ -231,10 +236,19 @@
 九、安装包内容与来源说明
 ------------------------
 
-汉化插件：SunlessSeaChineseTranslation 6.0.0
+游戏文本汉化：InstantComet/SunlessSea
+项目地址：https://github.com/InstantComet/SunlessSea
+最新版本：24.12.10（2024 年 12 月）
+说明：最初的《Sunless Sea》游戏文本汉化项目，项目 README 说明其延续自
+https://github.com/diskrubbish/Sunless_Sea_Chinese_Translation_Mod_Re
+本安装包的说明在此追溯并致谢其游戏文本汉化工作。
+授权说明：该仓库根目录未提供 LICENSE 文件，README 也未标注明确的开源许可证；
+相关权利归原作者及贡献者所有，本安装包仅作署名和来源说明。
+
+界面汉化插件：SunlessSeaChineseTranslation 6.0.0
 项目地址：https://github.com/tinygrox/SunlessSeaCN
 6.0.0 版本源码：https://github.com/tinygrox/SunlessSeaCN/tree/6.0.0
-说明：该插件用于《Sunless Sea》的中文汉化，本项目按其发布内容原样打包，未修改插件程序。
+说明：该插件用于《Sunless Sea》的界面汉化，本项目按其发布内容原样打包，未修改插件程序。
 授权说明：原项目仓库根目录的 LICENSE 为 GNU GPL v3.0，README 同时声明采用 CC-BY 4.0 协议。
 本安装包未修改原汉化插件文件，按原样再分发，并附上许可证文本及署名说明，
 详见 licenses\THIRD-PARTY-NOTICES.txt 和 licenses\SunlessSeaCN-LICENSE.txt。
