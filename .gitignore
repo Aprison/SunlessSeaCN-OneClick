@@ -1,0 +1,10 @@
+# Build output and caches
+/dist/
+/.cache/
+*.part
+*.tmp
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
