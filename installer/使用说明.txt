@@ -259,6 +259,7 @@ https://github.com/diskrubbish/Sunless_Sea_Chinese_Translation_Mod_Re
 许可证：MIT License（Copyright (c) 2018 Bepis），全文见 licenses\BepInEx-LICENSE.txt。
 
 自动安装脚本：本安装包附带，只存放在本机执行的文件复制、校验、备份和回滚逻辑。
+程序说明：本安装包新增的自动安装脚本及相关程序由模型 DeepSeek 在 ZCode 上完成。
 本安装包不包含《Sunless Sea》游戏本体，请通过 Steam 等正规渠道拥有并安装游戏。
 
 

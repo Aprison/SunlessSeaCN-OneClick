@@ -46,3 +46,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build-package.ps1
 - BepInEx 5.4.23.5：MIT License（Copyright (c) 2018 Bepis），全文见 [installer/licenses/BepInEx-LICENSE.txt](installer/licenses/BepInEx-LICENSE.txt)。
 - 本仓库新增的安装脚本、打包脚本与文档：MIT License，见根目录 [LICENSE](LICENSE)。第三方组件仍适用其各自许可证，不在本仓库 MIT 授权范围内。
 - 本安装包不包含《Sunless Sea》游戏本体；游戏及相关素材的权利归其各自权利人所有。
+
+## 开发说明
+
+本仓库新增的安装脚本与打包脚本由模型 DeepSeek 在 ZCode 上完成。
